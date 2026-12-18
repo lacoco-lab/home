@@ -1,0 +1,17 @@
+---
+title: 'An Architecture for Predicate Learning and its Uses in Planning'
+authors:
+- Jan Dornhege
+- Niklas Jansen
+- Hector Geffner
+date: '2027'
+publishDate: '2026-12-17T00:00:00Z'
+publication_types:
+- article-journal
+publication: 'International Conference on Learning Representations (ICLR 2027)'
+links:
+- name: OpenReview
+  url: https://openreview.net/forum?id=WybjBVy8HC
+- name: PDF
+  url: https://openreview.net/pdf?id=WybjBVy8HC
+---
