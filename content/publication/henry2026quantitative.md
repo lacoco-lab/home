@@ -8,7 +8,7 @@ date: '2026'
 publishDate: '2026-10-27T00:00:00Z'
 publication_types:
 - article-journal
-publication: 'Preprint'
+publication: 'ICLR 2027 (accepted)'
 links:
 - name: Preprint
   url: https://arxiv.org/abs/2610.35715
